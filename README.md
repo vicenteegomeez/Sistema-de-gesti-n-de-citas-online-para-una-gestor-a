@@ -6,8 +6,6 @@
 **Autor:** Vicente Gómez Vaz  
 **Curso:** 2026/2027
 
-> Este README reproduce el contenido del anteproyecto y muestra las imágenes que aparecen en el documento original. También se incluye el PDF completo en el repositorio: [Anteproyecto.pdf](Anteproyecto.pdf).
-
 ## Índice
 
 1. [Introducción](#introducción)
