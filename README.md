@@ -126,7 +126,7 @@ El modelo Entidad-Relación representa las entidades principales y las relacione
 
 ## 8. Entornos de aplicación del proyecto
 
-Para desarrollar y probar el proyecto se utilizará un entorno virtualizado. Crearé una máquina virtual con Ubuntu, para ello utilizaré Visual Studio Code, donde instalaré y configuraré Apache, PHP y MySQL. Esta máquina actuará como servidor de la aplicación. El equipo físico lo utilizaré como estación de trabajo para escribir el código, administrar el servidor y comprobar el funcionamiento desde un navegador.
+Para desarrollar y probar el proyecto se utilizará un entorno virtualizado. Crearé una máquina virtual con Ubuntu, para ello utilizaré Virtual Box, donde instalaré y configuraré Apache, PHP y MySQL. Esta máquina actuará como servidor de la aplicación. El equipo físico lo utilizaré como estación de trabajo para escribir el código, administrar el servidor y comprobar el funcionamiento desde un navegador.
 
 En cuanto a la red, configuraré un adaptador de red virtual en VirtualBox que permita la comunicación entre el equipo cliente y el servidor. Durante las pruebas se comprobará que la página web responde correctamente y que los servicios necesarios están activos.
 
