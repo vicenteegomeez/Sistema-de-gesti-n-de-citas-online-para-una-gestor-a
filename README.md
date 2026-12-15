@@ -1,49 +1,43 @@
-# Anteproyecto
-## Sistema de gestión de citas online para una gestoría
-
-**Proyecto Intermodular de Administración de Sistemas Informáticos en Red**  
-**Ciclo Formativo de Grado Superior · 2.º ASIR**  
-**Autor:** Vicente Gómez Vaz  
-**Curso:** 2026/2027
+# Sistema de gestión de citas online para una gestoría
 
 ## Índice
 
-1. [Introducción](#introducción)
-2. [Título](#1-título)
-3. [Descripción](#2-descripción)
-4. [Justificación](#3-justificación)
-5. [Objetivos](#4-objetivos)
-6. [Lenguajes de programación y tecnologías](#5-lenguajes-de-programación-y-tecnologías)
-7. [Prototipo de interfaz de usuario](#6-prototipo-de-interfaz-de-usuario)
-8. [Gestor de bases de datos](#7-gestor-de-bases-de-datos)
-9. [Entornos de aplicación del proyecto](#8-entornos-de-aplicación-del-proyecto)
-10. [Fases de desarrollo](#9-fases-de-desarrollo)
-11. [Módulos del ciclo formativo relacionados](#10-módulos-del-ciclo-formativo-relacionados)
-12. [Anexos y bibliografía](#11-anexos-y-bibliografía)
+- [Introducción](#introducción)
+- [1. Título](#1-título)
+- [2. Descripción](#2-descripción)
+- [3. Justificación](#3-justificación)
+- [4. Objetivos](#4-objetivos)
+- [5. Lenguajes de programación y tecnologías](#5-lenguajes-de-programación-y-tecnologías)
+- [6. Prototipo de interfaz de usuario](#6-prototipo-de-interfaz-de-usuario)
+- [7. Gestor de bases de datos](#7-gestor-de-bases-de-datos)
+- [8. Entornos de aplicación del proyecto](#8-entornos-de-aplicación-del-proyecto)
+- [9. Fases de desarrollo](#9-fases-de-desarrollo)
+- [10. Módulos del ciclo formativo relacionados](#10-módulos-del-ciclo-formativo-relacionados)
+- [11. Anexos y bibliografía](#11-anexos-y-bibliografía)
 
 ---
 
 ## Introducción
 
-El propósito de este documento es presentar el anteproyecto del futuro Proyecto de Fin de Grado. Este anteproyecto es un paso fundamental, ya que servirá como una investigación preliminar del caso planteado. Su correcta elaboración es crucial para definir los conceptos clave y establecer las bases sólidas necesarias para el desarrollo del proyecto final.
+El propósito de este documento es presentar el anteproyecto del futuro Proyecto Intermodular. Este anteproyecto es un paso fundamental, ya que servirá como una investigación preliminar del caso planteado. Su correcta elaboración es crucial para definir los conceptos clave y establecer las bases sólidas necesarias para el desarrollo del proyecto final.
 
 Cada anteproyecto debe ser aprobado por el profesor para poder iniciar la fase de ejecución del proyecto final. En las siguientes secciones, se detallarán los puntos clave de esta investigación, los cuales se presentarán en el índice de contenidos:
 
-1. Título.
-2. Descripción.
-3. Justificación (inicial del proyecto).
-4. Objetivos (principales y secundarios a cumplir del proyecto planteado).
-5. Lenguajes de programación y tecnologías.
-6. Prototipo de interfaz de usuario.
-7. Gestor de Base de Datos (al menos el modelo Entidad-Relación).
-8. Entornos de aplicación del proyecto.
-9. Fases de desarrollo.
-10. Módulos del ciclo formativo relacionados.
-11. Anexos y bibliografía.
+- Título.
+- Descripción.
+- Justificación.
+- Objetivos.
+- Lenguajes de programación y tecnologías.
+- Prototipo de interfaz de usuario.
+- Gestor de bases de datos.
+- Entornos de aplicación del proyecto.
+- Fases de desarrollo.
+- Módulos del ciclo formativo relacionados.
+- Anexos y bibliografía.
 
 ## 1. Título
 
-Sistema de gestión de citas online para una gestoría.
+**Sistema de gestión de citas online para una gestoría.**
 
 ## 2. Descripción
 
@@ -59,7 +53,7 @@ La aplicación web propuesta pretende centralizar esta información y facilitar 
 
 Actualmente existen herramientas que permiten organizar citas y reservas online, como Google Calendar, Calendly y SimplyBook.me. Google Calendar facilita la creación y el uso compartido de calendarios, mientras que Calendly y SimplyBook.me ofrecen funciones orientadas a que los usuarios seleccionen horarios y reserven servicios.
 
-Otra mejora prevista sería reunir en un mismo entorno las funciones que actualmente se realizan de forma separada: la consulta de disponibilidad, la solicitud de citas por parte de los clientes y la gestión interna por parte de los trabajadores. Los empleados dispondrán de un calendario común donde podrán revisar las citas, confirmar solicitudes, cambiar horarios y cancelar reservas. Con esto evitamos que la información quede repartida en agendas de papel, calendarios individuales y llamadas telefónicas para evitar errores. Además, al ser un desarrollo propio, se pueden modificar los formularios, los tipos de trámite, los permisos y las reglas de reserva cuando la gestoría lo necesite, sin depender de la configuración estándar de una plataforma externa.
+Otra mejora prevista sería reunir en un mismo entorno las funciones que actualmente se realizan de forma separada: la consulta de disponibilidad, la solicitud de citas por parte de los clientes y la gestión interna por parte de los trabajadores. Los empleados dispondrán de un calendario común donde podrán revisar las citas, confirmar solicitudes, cambiar horarios y cancelar reservas. De esta forma, se evitará que la información quede repartida entre agendas de papel, calendarios individuales y llamadas telefónicas, reduciendo posibles errores de organización. Además, al ser un desarrollo propio, se pueden modificar los formularios, los tipos de trámite, los permisos y las reglas de reserva cuando la gestoría lo necesite, sin depender de la configuración estándar de una plataforma externa.
 
 Por tanto, la ventaja principal del proyecto es la personalización y la integración del proceso de trabajo. Se buscará que la aplicación sea sencilla de utilizar para los clientes y práctica para los trabajadores.
 
@@ -68,6 +62,8 @@ La principal diferencia será su adaptación a las necesidades concretas de una 
 ## 4. Objetivos
 
 El objetivo principal es desarrollar e implantar una aplicación web que centralice la gestión de citas de una gestoría y facilite la consulta de disponibilidad tanto a los clientes como a los trabajadores.
+
+Los objetivos específicos son:
 
 - Diseñar e implementar una página web accesible desde un navegador, con una zona para clientes y otra zona privada para trabajadores.
 - Crear una base de datos que almacene clientes, trabajadores, horarios y citas, manteniendo correctamente las relaciones entre ellos.
@@ -90,7 +86,7 @@ PHP lo utilizaré para programar la parte del servidor. Se encargará de procesa
 
 ### MySQL
 
-MySQL será el sistema gestor de bases de datos utilizado para almacenar clientes, trabajadores, citas y horarios. Permitirá realizar consultas y mantener la información organizada.
+MySQL va a ser el sistema gestor de bases de datos propuesto para almacenar clientes, trabajadores, citas y horarios. Permitirá realizar consultas y mantener la información organizada.
 
 ### Ubuntu Server y Apache
 
@@ -102,29 +98,35 @@ Bash se utilizará para realizar tareas de administración y automatización en 
 
 ## 6. Prototipo de interfaz de usuario
 
-Las siguientes imágenes muestran el prototipo de la interfaz de usuario incluido en el anteproyecto.
+A continuación se muestran los prototipos iniciales de la aplicación. Representan algunas de las pantallas que podrán utilizar los clientes y los trabajadores.
 
-### Selección del trámite y del horario
+### Selección del trámite
 
-![Prototipo de selección del trámite](docs/prototipo-seleccion-tramite.png)
+![Prototipo de selección de trámite](img/prototipo-seleccion-tramite.png)
 
-![Prototipo de selección del horario](docs/prototipo-seleccion-horario.png)
+### Selección del horario
 
-### Confirmación de cita y calendario del equipo
+![Prototipo de selección de horario](img/prototipo-seleccion-horario.png)
 
-![Prototipo de confirmación de cita](docs/prototipo-confirmacion.png)
+### Confirmación de la cita
 
-![Prototipo del calendario del equipo](docs/prototipo-calendario-equipo.png)
+![Prototipo de confirmación de cita](img/prototipo-confirmacion.png)
+
+### Calendario del equipo de trabajo
+
+![Prototipo del calendario del equipo](img/prototipo-calendario-equipo.png)
 
 ## 7. Gestor de bases de datos
 
-Se utilizará MySQL como sistema gestor de bases de datos. El modelo Entidad-Relación incluido en el anteproyecto representa las entidades CLIENTE, TRABAJADOR, CITA y HORARIO, junto con sus relaciones.
+El sistema gestor de bases de datos que se utilizará será MySQL. La base de datos almacenará la información de los clientes, trabajadores, citas y horarios.
 
-![Modelo Entidad-Relación de la base de datos](docs/modelo-entidad-relacion.png)
+El modelo Entidad-Relación representa las entidades principales y las relaciones entre ellas.
+
+![Modelo Entidad-Relación](img/modelo-entidad-relacion.png)
 
 ## 8. Entornos de aplicación del proyecto
 
-Para desarrollar y probar el proyecto se utilizará un entorno virtualizado. Crearé una máquina virtual con Ubuntu, donde instalaré y configuraré Apache, PHP y MySQL. Esta máquina actuará como servidor de la aplicación. El equipo físico lo utilizaré como estación de trabajo para escribir el código, administrar el servidor y comprobar el funcionamiento desde un navegador.
+Para desarrollar y probar el proyecto se utilizará un entorno virtualizado. Crearé una máquina virtual con Ubuntu, para ello utilizaré Visual Studio Code, donde instalaré y configuraré Apache, PHP y MySQL. Esta máquina actuará como servidor de la aplicación. El equipo físico lo utilizaré como estación de trabajo para escribir el código, administrar el servidor y comprobar el funcionamiento desde un navegador.
 
 En cuanto a la red, configuraré un adaptador de red virtual en VirtualBox que permita la comunicación entre el equipo cliente y el servidor. Durante las pruebas se comprobará que la página web responde correctamente y que los servicios necesarios están activos.
 
@@ -162,41 +164,55 @@ Se documentarán las tareas necesarias para mantener el sistema, como revisar lo
 
 ### Módulos de primer curso
 
-- **Fundamentos de Hardware:** recursos de procesador, memoria RAM y almacenamiento necesarios para ejecutar el servidor y atender las peticiones de los usuarios.
-- **Gestión de Bases de Datos:** conocimientos de diseño de bases de datos relacionales, creación de tablas, claves primarias y externas y realización de consultas para gestionar clientes, trabajadores, horarios y citas.
-- **Implantación de Sistemas Operativos:** instalación y configuración de Ubuntu como sistema operativo del servidor, realizando las tareas básicas de administración.
-- **Lenguajes de Marcas y Sistemas de Gestión de Información:** HTML y CSS para estructurar y presentar las páginas web y los formularios.
-- **Planificación y Administración de Redes:** red del entorno virtual y comprobación de la comunicación entre el cliente y el servidor. También el acceso desde otras redes.
-- **Digitalización:** el proyecto transforma un proceso que se realiza mediante llamadas y agendas en un procedimiento digital y centralizado.
-- **Sostenibilidad:** la reducción de llamadas y del uso de papel puede mejorar el aprovechamiento del tiempo y de los recursos de la gestoría.
-- **Itinerario Personal para la Empleabilidad I:** la planificación, la organización de tareas, la comunicación con la empresa y la identificación de las necesidades de los usuarios.
+**Fundamentos de Hardware:** recursos de procesador, memoria RAM y almacenamiento necesarios para ejecutar el servidor y atender las peticiones de los usuarios.
+
+**Gestión de Bases de Datos:** conocimientos de diseño de bases de datos relacionales, creación de tablas, claves primarias y externas y realización de consultas para gestionar clientes, trabajadores, horarios y citas.
+
+**Implantación de Sistemas Operativos:** instalación y configuración de Ubuntu como sistema operativo del servidor, realizando las tareas básicas de administración.
+
+**Lenguajes de Marcas y Sistemas de Gestión de Información:** HTML y CSS para estructurar y presentar las páginas web y los formularios.
+
+**Planificación y Administración de Redes:** red del entorno virtual y comprobación de la comunicación entre el cliente y el servidor. También el acceso desde otras redes.
+
+**Digitalización:** el proyecto transforma un proceso que se realiza mediante llamadas y agendas en un procedimiento digital y centralizado.
+
+**Sostenibilidad:** la reducción de llamadas y del uso de papel puede mejorar el aprovechamiento del tiempo y de los recursos de la gestoría.
+
+**Itinerario Personal para la Empleabilidad I:** la planificación, la organización de tareas, la comunicación con la empresa y la identificación de las necesidades de los usuarios.
 
 ### Módulos de segundo curso
 
-- **Administración de Sistemas Operativos:** creación de usuarios y asignación de permisos en el servidor para controlar el acceso a los recursos.
-- **Administración de Sistemas Gestores de Bases de Datos:** instalación, configuración y administración de MySQL, además de realizar consultas, gestionar usuarios y permisos y mantener copias de seguridad.
-- **Implantación de Aplicaciones Web:** realización de la aplicación en el servidor web y comprobación de su funcionamiento desde los navegadores de los clientes.
-- **Seguridad y Alta Disponibilidad:** aplicación de medidas para proteger el acceso a la aplicación y a los datos personales, asignación de los permisos y configuración de copias de seguridad para poder recuperar la información.
-- **Servicios de Red e Internet:** configuración del servicio web y estudio del envío de avisos por correo electrónico cuando se solicite, confirme, modifique o cancele una cita.
-- **Inglés:** utilización de vocabulario técnico en inglés relacionado con servidores, redes, bases de datos, desarrollo web y seguridad.
-- **Itinerario Personal para la Empleabilidad II:** técnicas de organización y seguimiento del proyecto, habilidades de comunicación para atender las necesidades de la gestoría y presentar la solución.
+**Administración de Sistemas Operativos:** creación de usuarios y asignación de permisos en el servidor para controlar el acceso a los recursos.
+
+**Administración de Sistemas Gestores de Bases de Datos:** instalación, configuración y administración de MySQL.
+
+**Implantación de Aplicaciones Web:** realización de la aplicación en el servidor web y comprobación de su funcionamiento desde los navegadores de los clientes.
+
+**Seguridad y Alta Disponibilidad:** aplicación de medidas para proteger el acceso a la aplicación y a los datos personales, asignación de los permisos y configuración de copias de seguridad para poder recuperar la información.
+
+**Servicios de Red e Internet:** configuración del servicio web y estudio del envío de avisos por correo electrónico cuando se solicite, confirme, modifique o cancele una cita.
+
+**Inglés:** utilización de vocabulario técnico en inglés relacionado con servidores, redes, bases de datos, desarrollo web y seguridad.
+
+**Itinerario Personal para la Empleabilidad II:** técnicas de organización y seguimiento del proyecto, habilidades de comunicación para atender las necesidades de la gestoría y presentar la solución.
 
 ## 11. Anexos y bibliografía
 
 ### Anexos
 
-Enlace prototipo: Vista Previa Prototipo.
+- [Vista previa del prototipo](#6-prototipo-de-interfaz-de-usuario)
+- [Repositorio de GitHub](https://github.com/)
+- [Proyecto en Jira](https://www.atlassian.com/software/jira)
 
 ### Bibliografía y recursos de consulta
 
 La documentación técnica se consultará en las páginas oficiales de los proyectos y herramientas utilizadas. Entre las fuentes previstas se encuentran:
 
 - [Apache HTTP Server](https://httpd.apache.org/docs/)
+- [MySQL](https://dev.mysql.com/doc/)
+- [PHP](https://www.php.net/manual/es/)
+- [Ubuntu Server](https://ubuntu.com/server/docs)
+- [VirtualBox](https://www.virtualbox.org/wiki/Documentation)
 - [Google Calendar](https://calendar.google.com/)
 - [Calendly](https://calendly.com/)
 - [SimplyBook.me](https://simplybook.me/)
-
----
-
-**Proyecto Intermodular de Administración de Sistemas Informáticos en Red · Curso 2026/2027**  
-**Vicente Gómez Vaz**
