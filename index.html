@@ -1,1 +1,123 @@
-
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Presentación del proyecto ASIR: sistema de gestión de citas online para una gestoría.">
+  <title>Gestión de citas online | Proyecto ASIR</title>
+  <style>
+    :root{--green:#176b52;--dark:#123f34;--ink:#20312b;--muted:#64736d;--bg:#f7faf8;--line:#e1eae4;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:var(--ink);background:var(--bg)}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{background:linear-gradient(130deg,#123f34,#20785b);color:white;padding:76px 0 68px}
+    .tag{display:inline-block;border:1px solid #ffffff66;border-radius:30px;padding:5px 12px;font-size:.88rem}
+    h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.12;max-width:850px;margin:22px 0 14px}
+    header p{max-width:720px;color:#e0eee7;font-size:1.12rem}
+    .byline{color:#d4e5dc;font-size:.92rem;margin:22px 0}
+    .btn{display:inline-block;text-decoration:none;padding:11px 17px;border-radius:8px;background:white;color:var(--dark);font-weight:bold;margin:5px 8px 0 0}
+    .btn.alt{background:transparent;color:white;border:1px solid #ffffff88}
+    nav{position:sticky;top:0;background:#ffffffed;border-bottom:1px solid var(--line);z-index:4}
+    nav .wrap{display:flex;gap:22px;overflow-x:auto;padding:13px 0;white-space:nowrap}
+    nav a{color:var(--dark);text-decoration:none;font-size:.92rem;font-weight:bold}
+    main{padding:26px 0 70px}section{padding:38px 0;border-bottom:1px solid var(--line)}
+    h2{color:var(--dark);font-size:1.8rem;margin:0 0 12px}h3{color:var(--dark);margin:22px 0 8px}
+    .lead{font-size:1.1rem;color:var(--muted);max-width:900px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin-top:22px}
+    .card{background:white;border:1px solid var(--line);border-radius:13px;padding:20px}
+    .card h3{margin-top:0}.tech{display:inline-block;background:#e8f4ed;color:var(--dark);padding:7px 11px;border-radius:7px;margin:4px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+    figure{margin:0;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    figure img{display:block;width:100%;height:auto}figcaption{padding:11px 14px;color:var(--muted);font-size:.92rem}
+    .er{display:block;max-width:900px;width:100%;height:auto;margin:22px auto;background:white;border:1px solid var(--line);border-radius:12px;padding:8px}
+    li{margin:7px 0}footer{background:var(--dark);color:#d9e8e0;text-align:center;padding:25px 15px;font-size:.9rem}
+    @media(max-width:600px){header{padding:52px 0}nav .wrap{gap:16px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="tag">Proyecto Intermodular · 2.º ASIR · Curso 2026/2027</span>
+    <h1>Sistema de gestión de citas online para una gestoría</h1>
+    <p>Aplicación web para centralizar las reservas, consultar la disponibilidad de los trabajadores y facilitar la gestión de citas desde un único lugar.</p>
+    <div class="byline">Autor: Vicente Gómez Vaz</div>
+    <a class="btn" href="Anteproyecto.pdf" target="_blank" rel="noopener">Consultar anteproyecto PDF</a>
+    <a class="btn alt" href="README.md">Leer anteproyecto en README</a>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#proyecto">Proyecto</a><a href="#funciones">Funciones</a><a href="#tecnologias">Tecnologías</a>
+  <a href="#prototipo">Prototipo</a><a href="#datos">Base de datos</a><a href="#fases">Fases</a>
+</div></nav>
+<main class="wrap">
+  <section id="proyecto">
+    <h2>¿En qué consiste?</h2>
+    <p class="lead">El proyecto consiste en desarrollar una aplicación web que permita gestionar las citas de una gestoría desde un único sistema. Los clientes podrán consultar los horarios disponibles y solicitar una cita sin tener que llamar por teléfono. También podrán consultar sus citas y solicitar cambios o cancelaciones según las condiciones que establezca la gestoría.</p>
+    <p>Los trabajadores dispondrán de un área privada desde la que podrán consultar el calendario general, revisar las citas asignadas y administrar los horarios disponibles. La aplicación contará con una base de datos centralizada para almacenar la información de clientes, trabajadores, citas y disponibilidad.</p>
+  </section>
+  <section id="funciones">
+    <h2>Funciones principales</h2>
+    <div class="grid">
+      <article class="card"><h3>Solicitar citas</h3><p>Los clientes podrán consultar los horarios disponibles y enviar una solicitud de cita.</p></article>
+      <article class="card"><h3>Consultar y modificar</h3><p>Los clientes podrán consultar sus citas y solicitar cambios o cancelaciones según las condiciones de la gestoría.</p></article>
+      <article class="card"><h3>Calendario común</h3><p>Los trabajadores podrán consultar las citas, revisar solicitudes y gestionar los horarios desde un área privada.</p></article>
+      <article class="card"><h3>Gestión centralizada</h3><p>La información de clientes, trabajadores, citas y disponibilidad se almacenará en una base de datos centralizada.</p></article>
+    </div>
+  </section>
+  <section>
+    <h2>Problema que se quiere resolver</h2>
+    <p>En las semanas de más trabajo, la gestoría recibe muchas llamadas para pedir o cambiar citas. La gestión mediante agendas de papel o Google Calendar puede consumir tiempo y provocar errores o falta de coordinación entre compañeros.</p>
+    <p>La propuesta pretende reunir la consulta de disponibilidad, las solicitudes de los clientes y la gestión interna de los trabajadores. La diferencia principal será adaptar el sistema a los trámites, empleados y horarios concretos de una gestoría.</p>
+  </section>
+  <section id="tecnologias">
+    <h2>Tecnologías previstas</h2>
+    <div>
+      <span class="tech">HTML</span><span class="tech">CSS</span><span class="tech">PHP</span><span class="tech">MySQL</span>
+      <span class="tech">Ubuntu Server</span><span class="tech">Apache</span><span class="tech">Bash</span><span class="tech">VirtualBox</span>
+    </div>
+    <div class="grid">
+      <article class="card"><h3>Interfaz web</h3><p>HTML y CSS para estructurar y presentar páginas, formularios y elementos del calendario.</p></article>
+      <article class="card"><h3>Servidor</h3><p>PHP procesará los formularios, las sesiones y la comunicación con la base de datos. Apache servirá las páginas web.</p></article>
+      <article class="card"><h3>Base de datos</h3><p>MySQL almacenará los datos de clientes, trabajadores, citas y horarios.</p></article>
+      <article class="card"><h3>Infraestructura</h3><p>Ubuntu Server se utilizará como sistema operativo del servidor y VirtualBox para crear el entorno virtual de pruebas.</p></article>
+    </div>
+  </section>
+  <section id="prototipo">
+    <h2>Prototipo de interfaz</h2>
+    <p>Estas imágenes corresponden a los prototipos incluidos en el anteproyecto.</p>
+    <h3>Selección del trámite y del horario</h3>
+    <div class="gallery">
+      <figure><img src="docs/prototipo-seleccion-tramite.png" alt="Pantalla de selección del trámite"><figcaption>Selección del tipo de trámite.</figcaption></figure>
+      <figure><img src="docs/prototipo-seleccion-horario.png" alt="Pantalla de selección del horario"><figcaption>Selección del trabajador, fecha y hora.</figcaption></figure>
+    </div>
+    <h3>Confirmación y calendario del equipo</h3>
+    <div class="gallery">
+      <figure><img src="docs/prototipo-confirmacion.png" alt="Pantalla de confirmación de cita"><figcaption>Confirmación de la solicitud de cita.</figcaption></figure>
+      <figure><img src="docs/prototipo-calendario-equipo.png" alt="Calendario del equipo"><figcaption>Calendario compartido de los trabajadores.</figcaption></figure>
+    </div>
+  </section>
+  <section id="datos">
+    <h2>Modelo Entidad-Relación</h2>
+    <p>El modelo inicial de la base de datos contempla las entidades CLIENTE, TRABAJADOR, CITA y HORARIO, relacionadas mediante claves primarias y foráneas.</p>
+    <img class="er" src="docs/modelo-entidad-relacion.png" alt="Modelo Entidad-Relación de la base de datos">
+  </section>
+  <section id="fases">
+    <h2>Fases de desarrollo</h2>
+    <ol>
+      <li><strong>Planificación inicial:</strong> definir alcance, objetivos, necesidades y recursos.</li>
+      <li><strong>Análisis y diseño:</strong> concretar requisitos, pantallas, modelo de datos y red.</li>
+      <li><strong>Desarrollo e implementación:</strong> instalar los servicios y programar la aplicación.</li>
+      <li><strong>Pruebas y validación:</strong> comprobar reservas, horarios, permisos y copias de seguridad.</li>
+      <li><strong>Despliegue:</strong> preparar el entorno y comprobar el acceso.</li>
+      <li><strong>Mantenimiento y soporte:</strong> revisar servicios, actualizaciones, copias de seguridad y errores.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Documentación</h2>
+    <p>El repositorio contiene el README con el anteproyecto en formato Markdown, las imágenes en la carpeta <code>docs</code> y el documento original en PDF.</p>
+    <a class="btn" href="Anteproyecto.pdf" target="_blank" rel="noopener">Abrir PDF del anteproyecto</a>
+    <a class="btn" href="README.md">Abrir README</a>
+  </section>
+</main>
+<footer>Proyecto Intermodular ASIR · Curso 2026/2027 · Vicente Gómez Vaz</footer>
+</body>
+</html>
