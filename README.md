@@ -13,7 +13,8 @@
 - [8. Entornos de aplicación del proyecto](#8-entornos-de-aplicación-del-proyecto)
 - [9. Fases de desarrollo](#9-fases-de-desarrollo)
 - [10. Módulos del ciclo formativo relacionados](#10-módulos-del-ciclo-formativo-relacionados)
-- [11. Anexos y bibliografía](#11-anexos-y-bibliografía)
+- [11. Presupuestos](#11-presupuestos)
+- [12. Anexos y bibliografía](#12-anexos-y-bibliografía)
 
 ---
 
@@ -196,7 +197,39 @@ Se documentarán las tareas necesarias para mantener el sistema, como revisar lo
 
 **Itinerario Personal para la Empleabilidad II:** técnicas de organización y seguimiento del proyecto, habilidades de comunicación para atender las necesidades de la gestoría y presentar la solución.
 
-## 11. Anexos y bibliografía
+## 11. Presupuestos
+
+### A. **HARDWARE**
+
+| **Recurso**                                        | **Precio estimado** |
+| -------------------------------------------------- | ------------------- |
+| Ordenador de sobremesa                             | 650€                |
+| Monitor                                            | 120€                |
+| Teclado y ratón                                    | 25€                 |
+| Disco duro externo de 1tb para copias de seguridad | 60€                |
+
+### B. **SOFTWARE**
+
+| **Software**             | **Precio** |
+| ------------------------ | ---------- |
+| Ubuntu Server/Desktop    | 0€         |
+| Apache                   | 0€         |
+| PHP                      | 0€         |
+| MySQL                    | 0€         |
+| VirtualBox               | 0€         |
+| Visual Studio Code       | 0€         |
+| Navegador web            | 0€         |
+
+### C. **SERVICIOS Y ALOJAMIENTO**
+
+| **Recurso**           | **Precio estimado** |
+| --------------------- | ------------------- |
+| Dominio web           | 12€/año             |
+| Servidor VPS          | 6€/mes              |
+| Certificado SSL       | 0€                  |
+| Conexión a internet   | 30€/mes             |
+
+## 12. Anexos y bibliografía
 
 ### Anexos
 
