@@ -201,8 +201,8 @@ Se documentarán las tareas necesarias para mantener el sistema, como revisar lo
 ### Anexos
 
 - [Vista previa del prototipo](#6-prototipo-de-interfaz-de-usuario)
-- [Repositorio de GitHub](https://github.com/)
-- [Proyecto en Jira](https://www.atlassian.com/software/jira)
+- [Repositorio de GitHub](https://github.com/vicenteegomeez/Sistema-de-gesti-n-de-citas-online-para-una-gestor-a.git)
+- [Proyecto en Jira](https://vicentegv.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiMjk4ODBjYTE3YzI3NGViNmIxNDVjNzUyM2I5NzhmOWIiLCJwIjoiaiJ9)
 - [Index proyecto](https://vicenteegomeez.github.io/Sistema-de-gesti-n-de-citas-online-para-una-gestor-a/)
 
 ### Bibliografía y recursos de consulta
