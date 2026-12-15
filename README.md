@@ -200,7 +200,7 @@ Se documentarán las tareas necesarias para mantener el sistema, como revisar lo
 
 ### Anexos
 
-- [Vista previa del prototipo](#6-prototipo-de-interfaz-de-usuario)
+- [Vista previa del prototipo](https://www.figma.com/make/3YIQ8QnSdxf5Fnxybbj44S/Gesti%C3%B3n-de-citas-online?fullscreen=1&t=TcD0zNXSRIfJuXjb-1&code-node-id=0-6)
 - [Repositorio de GitHub](https://github.com/vicenteegomeez/Sistema-de-gesti-n-de-citas-online-para-una-gestor-a.git)
 - [Proyecto en Jira](https://vicentegv.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiMjk4ODBjYTE3YzI3NGViNmIxNDVjNzUyM2I5NzhmOWIiLCJwIjoiaiJ9)
 - [Index proyecto](https://vicenteegomeez.github.io/Sistema-de-gesti-n-de-citas-online-para-una-gestor-a/)
